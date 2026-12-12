@@ -19,34 +19,6 @@
  
 ---
  
-### 📈 Impact by the Numbers
- 
-<table align="center">
-  <tr>
-    <td align="center"><h2>1.2M+</h2><sub>users on the platform<br/>I build &amp; maintain</sub></td>
-    <td align="center"><h2>49s → 1s</h2><sub>API latency cut by<br/>fixing N+1 queries</sub></td>
-    <td align="center"><h2>6.3s → 110ms</h2><sub>login endpoint<br/>response time</sub></td>
-    <td align="center"><h2>812</h2><sub>redundant queries removed<br/>from a single request</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><h2>32% → 7%</h2><sub>Android app<br/>crash rate</sub></td>
-    <td align="center"><h2>~30%</h2><sub>Azure compute savings<br/>(~$970/month, zero downtime)</sub></td>
-    <td align="center"><h2>20</h2><sub>critical &amp; high-severity<br/>vulnerabilities patched</sub></td>
-    <td align="center"><h2>Since 2017</h2><sub>shipping production code in<br/>healthcare, government &amp; ERP</sub></td>
-  </tr>
-</table>
- 
-<details>
-<summary><b>🏆 Career highlights</b></summary>
-<br/>
- 
-- **Baituljannah** (Full Stack Engineer, remote, Malaysia): owned features end to end across **5 codebases** (Laravel/MySQL API, Go chat service, React Native app, Nuxt and Next.js web apps). Built a high-volume **AWS SES email platform** with sender rotation, quota management and bounce handling. Reworked background jobs, taking one from **11s to 2.9ms** and removing **816 redundant daily jobs**. Right-sized **21 Azure VMs** against real utilization.
-- **BerkatSoft** (Full Stack Engineer): built ERP systems (sales, purchasing, production, assets) and clinic management systems with **Laravel, Express.js, Next.js, Vue.js and PostgreSQL**, including RBAC, reporting and real-time dashboards.
-- **BAPPEDA Kabupaten Bandung** (Senior Software Developer): led the migration of the **e-Monev** government system from Yii to CodeIgniter 3 on my own.
-- **PT Inditek Global Medika** (Programmer): built backend modules for a **hospital management system**: patient records, billing, scheduling and reporting.
- 
-</details>
- 
 ---
  
 ### 🛠️ Tech Stack
